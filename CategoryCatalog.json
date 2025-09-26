@@ -1,0 +1,36 @@
+{
+  "expenseCategories": [
+    { "name": "Food & Drink",     "symbol": "fork.knife",           "color": "#FF6B6B" },
+    { "name": "Household",        "symbol": "cart",                  "color": "#6C5CE7" },
+    { "name": "Transport",        "symbol": "car.fill",              "color": "#00B894" },
+    { "name": "Utilities",        "symbol": "bolt.fill",             "color": "#0984E3" },
+    { "name": "Phone & Internet", "symbol": "wifi",                  "color": "#00CEC9" },
+    { "name": "Housing",          "symbol": "house.fill",            "color": "#E17055" },
+    { "name": "Clothing",         "symbol": "tshirt.fill",           "color": "#A29BFE" },
+    { "name": "Auto Service",     "symbol": "car.2.fill",            "color": "#55EFC4" },
+    { "name": "Entertainment",    "symbol": "gamecontroller",        "color": "#FDCB6E" },
+    { "name": "Beauty",           "symbol": "scissors",              "color": "#E84393" },
+    { "name": "Social",           "symbol": "person.2.fill",         "color": "#2D3436" },
+    { "name": "Education",        "symbol": "graduationcap.fill",    "color": "#74B9FF" },
+    { "name": "Insurance",        "symbol": "shield",                "color": "#636E72" },
+    { "name": "Tax",              "symbol": "doc.text.fill",         "color": "#D63031" },
+    { "name": "Healthcare",       "symbol": "cross.case.fill",       "color": "#81ECEC" },
+    { "name": "Fees",             "symbol": "creditcard",            "color": "#B2BEC3" },
+    { "name": "Flight",           "symbol": "airplane",              "color": "#F39C12" },
+    { "name": "Subscription",     "symbol": "repeat",                "color": "#8E44AD" },
+    { "name": "Pet",              "symbol": "pawprint.fill",         "color": "#27AE60" },
+    { "name": "Gift",             "symbol": "gift.fill",             "color": "#E67E22" },
+    { "name": "Service Fee",      "symbol": "dollarsign.circle",     "color": "#7F8C8D" },
+    { "name": "Transfer",         "symbol": "arrow.left.arrow.right","color": "#95A5A6" },
+    { "name": "Credit Card",      "symbol": "creditcard.fill",       "color": "#C0392B" },
+    { "name": "Donation",         "symbol": "gift.fill",             "color": "#27AE60" },
+    { "name": "Other",            "symbol": "ellipsis.circle",       "color": "#8395A7" }
+  ],
+  "incomeCategories": [
+    { "name": "Salary",       "symbol": "banknote",                   "color": "#00C853" },
+    { "name": "Bonus",        "symbol": "gift.circle",                "color": "#FFD600" },
+    { "name": "Investment",   "symbol": "chart.line.uptrend.xyaxis",  "color": "#2962FF" },
+    { "name": "Side Hustle",  "symbol": "briefcase.fill",             "color": "#AA00FF" },
+    { "name": "Other",        "symbol": "ellipsis.circle",            "color": "#B0BEC5" }
+  ],
+}
