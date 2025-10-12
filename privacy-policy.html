@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moneymo – Privacy Policy</title>
+<style>
+  :root{--fg:#eaeaea;--muted:#b5b5b5;--bg:#0f0f10;--card:#17181a;--acc:#4ea1ff}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji"}
+  .wrap{max-width:900px;margin:0 auto;padding:28px 18px 64px}
+  .langbar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+  .langbar button{border:1px solid #2a2c30;background:#141518;color:var(--fg);padding:6px 10px;border-radius:12px;cursor:pointer}
+  .langbar button.active{border-color:var(--acc);color:#fff}
+  h1{font-size:28px;line-height:1.2;margin:10px 0 6px}
+  h2{font-size:20px;margin:26px 0 8px}
+  h3{font-size:16px;margin:18px 0 4px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid #232428;border-radius:14px;padding:16px 18px;margin:14px 0}
+  .muted{color:var(--muted)}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+  .section{display:none}
+  .section.active{display:block}
+  a{color:var(--acc);text-decoration:none}
+  ul{margin:8px 0 8px 20px}
+  footer{margin-top:28px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 class="mono">Moneymo – Privacy Policy</h1>
+  <div class="muted" id="updated">Last updated: 2025-10-13</div>
+
+  <!-- language switcher -->
+  <div class="langbar" aria-label="Language">
+    <button data-lang="en" class="active">English</button>
+    <button data-lang="zh-Hant">繁體中文</button>
+    <button data-lang="zh-Hans">简体中文</button>
+    <button data-lang="ja">日本語</button>
+    <button data-lang="ko">한국어</button>
+  </div>
+
+  <!-- ENGLISH -->
+  <section class="section active" id="sec-en" lang="en">
+    <div class="card">
+      <p>
+        This Privacy Policy explains how <strong>Moneymo</strong> (“the App”, “we”, “us”) collects, uses, and protects your information.
+        It is written to meet App Store requirements and applies to all versions of the App, including iOS 15.6+.
+      </p>
+    </div>
+
+    <h2>1) What we collect</h2>
+    <div class="card">
+      <h3>Account & Authentication</h3>
+      <ul>
+        <li>Email and user ID when you sign in with <strong>Google Sign-In</strong>.</li>
+      </ul>
+      <h3>Expense data you create</h3>
+      <ul>
+        <li>Text items you enter (income/expense, amount, category, date, currency, notes).</li>
+        <li>Optional receipt information parsed from camera screenshots/photos or speech input.</li>
+      </ul>
+      <h3>Device & Diagnostics</h3>
+      <ul>
+        <li>Basic device/OS information and crash/analytics events (via <strong>Firebase</strong>) to improve stability.</li>
+      </ul>
+      <h3>Advertising data</h3>
+      <ul>
+        <li>Ad performance and identifiers provided by <strong>Google AdMob</strong> (with your consent for tracking per ATT).</li>
+      </ul>
+    </div>
+
+    <h2>2) How we use your data</h2>
+    <div class="card">
+      <ul>
+        <li>Provide core features such as AI bookkeeping, search, analytics, and multi-currency support.</li>
+        <li>Sync across devices via <strong>Firebase Firestore</strong> when you choose cloud sync.</li>
+        <li>Process purchases and subscriptions using <strong>StoreKit</strong>.</li>
+        <li>Show optional rewarded/interstitial ads (AdMob) for additional AI credits if you are not subscribed.</li>
+        <li>Maintain security, prevent abuse, and comply with legal obligations.</li>
+      </ul>
+    </div>
+
+    <h2>3) On-device processing & permissions</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Camera/Photos</strong>: to scan receipts or import screenshots you choose.</li>
+        <li><strong>Microphone/Speech Recognition</strong>: to let you add entries by voice.</li>
+        <li><strong>Tracking (ATT)</strong>: only for personalized ads/measurement if you grant permission.</li>
+      </ul>
+      <p class="muted">You can deny or revoke permissions in iOS Settings at any time.</p>
+    </div>
+
+    <h2>4) Cloud sync & retention</h2>
+    <div class="card">
+      <p>
+        If you enable cloud sync, your entries are stored in your private Firestore space associated with your account.
+        You can clear local data anytime in the App. Cloud items can be “soft deleted” (marked with
+        <span class="mono">deletedAt</span>) from the App; contact us if you require permanent deletion from backups.
+      </p>
+    </div>
+
+    <h2>5) Ads, analytics & third-party partners</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Google AdMob</strong> – ads and rewarded credits; may use device identifiers per your ATT choice.</li>
+        <li><strong>Firebase</strong> – analytics, crash reports, and Firestore database for sync.</li>
+        <li><strong>Google Sign-In</strong> – authentication only (email and user ID).</li>
+        <li><strong>Apple StoreKit</strong> – in-app purchases and subscription status.</li>
+      </ul>
+      <p class="muted">These providers process data under their own policies. Links are available in their documentation.</p>
+    </div>
+
+    <h2>6) Your rights & choices</h2>
+    <div class="card">
+      <ul>
+        <li>Access and export your data by viewing entries in the App.</li>
+        <li>Delete locally (Settings → data tools) or soft-delete cloud entries from the App.</li>
+        <li>Opt-out of tracking by denying ATT, or purchase a subscription to remove ads.</li>
+        <li>Contact us to request account deletion and permanent cloud erasure.</li>
+      </ul>
+    </div>
+
+    <h2>7) Children</h2>
+    <div class="card">
+      <p>The App is not directed to children under 13. We do not knowingly collect data from children.</p>
+    </div>
+
+    <h2>8) Changes</h2>
+    <div class="card">
+      <p>We may update this policy. Material changes will be highlighted in-app and by updating the “Last updated” date.</p>
+    </div>
+
+    <h2>9) Contact</h2>
+    <div class="card">
+      <p>Email: <a href="mailto:[your-support-email]">[your-support-email]</a></p>
+    </div>
+
+    <footer>Copyright © 2025 Moneymo</footer>
+  </section>
+
+  <!-- TRADITIONAL CHINESE -->
+  <section class="section" id="sec-zh-Hant" lang="zh-Hant">
+    <div class="card">
+      <p>
+        本隱私權政策說明 <strong>Moneymo</strong>（以下稱「本 App」、「我們」）如何蒐集、使用與保護您的資料，符合 App Store 規範，適用於 iOS 15.6 以上版本。
+      </p>
+    </div>
+
+    <h2>一、我們蒐集的資料</h2>
+    <div class="card">
+      <h3>帳戶與登入</h3>
+      <ul>
+        <li>使用 <strong>Google 登入</strong>時取得的 Email 與使用者 ID。</li>
+      </ul>
+      <h3>您建立的記帳資料</h3>
+      <ul>
+        <li>您輸入的品項（收支、金額、類別、日期、幣別、備註）。</li>
+        <li>可選：由相機/相簿或語音輸入解析的收據資訊。</li>
+      </ul>
+      <h3>裝置與診斷</h3>
+      <ul>
+        <li>為改善穩定性所需的裝置/系統版本與事件（透過 <strong>Firebase</strong>）。</li>
+      </ul>
+      <h3>廣告相關</h3>
+      <ul>
+        <li><strong>Google AdMob</strong> 的成效與識別資訊（依您是否同意 ATT 追蹤）。</li>
+      </ul>
+    </div>
+
+    <h2>二、我們如何使用資料</h2>
+    <div class="card">
+      <ul>
+        <li>提供 AI 記帳、搜尋、分析與多幣別等功能。</li>
+        <li>在您啟用雲端同步時，使用 <strong>Firebase Firestore</strong> 於多裝置間同步。</li>
+        <li>使用 <strong>StoreKit</strong> 辦理內購與訂閱。</li>
+        <li>未訂閱者可觀看廣告取得額度（AdMob 廣告）。</li>
+        <li>維護安全、防止濫用並遵循法規。</li>
+      </ul>
+    </div>
+
+    <h2>三、裝置端處理與權限</h2>
+    <div class="card">
+      <ul>
+        <li><strong>相機/相簿</strong>：拍攝收據或選取截圖等影像。</li>
+        <li><strong>麥克風/語音辨識</strong>：以語音快速新增記帳。</li>
+        <li><strong>追蹤（ATT）</strong>：僅在您允許時用於個人化廣告/成效量測。</li>
+      </ul>
+      <p class="muted">您可隨時在 iOS 設定中關閉或撤回權限。</p>
+    </div>
+
+    <h2>四、雲端同步與保存</h2>
+    <div class="card">
+      <p>
+        啟用雲端同步後，資料會儲存在與您帳號對應的 Firestore 空間。
+        您可於 App 內清除本機資料；雲端資料可在 App 內進行「軟刪除」（以 <span class="mono">deletedAt</span> 標記）。
+        若需自備份中永久刪除，請與我們聯繫。
+      </p>
+    </div>
+
+    <h2>五、廣告、分析與第三方</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Google AdMob</strong>：廣告/獎勵機制（是否使用識別碼取決於您的 ATT 選擇）。</li>
+        <li><strong>Firebase</strong>：分析、崩潰回報與 Firestore 同步。</li>
+        <li><strong>Google 登入</strong>：僅用於驗證（Email、使用者 ID）。</li>
+        <li><strong>Apple StoreKit</strong>：處理內購與訂閱狀態。</li>
+      </ul>
+    </div>
+
+    <h2>六、您的權利</h2>
+    <div class="card">
+      <ul>
+        <li>隨時在 App 中檢視資料；可清除本機或在 App 內軟刪雲端資料。</li>
+        <li>不同意追蹤可拒絕 ATT；訂閱可移除廣告。</li>
+        <li>您可來信要求帳號刪除與雲端資料之永久刪除。</li>
+      </ul>
+    </div>
+
+    <h2>七、兒童</h2>
+    <div class="card"><p>本 App 不特別針對 13 歲以下兒童，並不刻意蒐集其資料。</p></div>
+
+    <h2>八、政策更新</h2>
+    <div class="card"><p>我們可能更新本政策；重大變更會於 App 內提示並更新「最後更新」日期。</p></div>
+
+    <h2>九、聯絡我們</h2>
+    <div class="card"><p>電子郵件：<a href="mailto:[your-support-email]">[your-support-email]</a></p></div>
+
+    <footer>版權所有 © 2025 Moneymo</footer>
+  </section>
+
+  <!-- SIMPLIFIED CHINESE -->
+  <section class="section" id="sec-zh-Hans" lang="zh-Hans">
+    <div class="card"><p>本隐私政策说明 <strong>Moneymo</strong> 如何收集、使用并保护您的信息，符合 App Store 规范，适用于 iOS 15.6 及以上。</p></div>
+    <h2>一、我们收集什么</h2>
+    <div class="card">
+      <h3>账户与登录</h3><ul><li>使用 <strong>Google 登录</strong>时的邮箱与用户 ID。</li></ul>
+      <h3>您创建的记账数据</h3><ul><li>收支、金额、类别、日期、币种、备注等。</li><li>可选：通过相机/相册或语音输入解析的票据信息。</li></ul>
+      <h3>设备与诊断</h3><ul><li>用于稳定性的设备/系统与事件（<strong>Firebase</strong>）。</li></ul>
+      <h3>广告数据</h3><ul><li><strong>Google AdMob</strong> 的成效与标识（取决于您对 ATT 的同意）。</li></ul>
+    </div>
+    <h2>二、用途</h2>
+    <div class="card"><ul>
+      <li>提供 AI 记账、搜索、分析与多币种功能。</li>
+      <li>启用云同步时，使用 <strong>Firebase Firestore</strong> 跨设备同步。</li>
+      <li>使用 <strong>StoreKit</strong> 处理内购与订阅。</li>
+      <li>未订阅者可通过 AdMob 广告获取额度。</li>
+      <li>安全与合规目的。</li>
+    </ul></div>
+    <h2>三、设备端处理与权限</h2>
+    <div class="card"><ul>
+      <li><strong>相机/相册</strong>：扫描票据或导入截图。</li>
+      <li><strong>麦克风/语音识别</strong>：语音快速记账。</li>
+      <li><strong>追踪（ATT）</strong>：仅在您允许时用于个性化广告/衡量。</li>
+    </ul></div>
+    <h2>四、云同步与保存</h2>
+    <div class="card"><p>开启云同步后，数据会存储在与您账号关联的 Firestore 空间。App 内可清除本地数据；云端可在 App 内进行“软删除”（<span class="mono">deletedAt</span> 标记）。如需从备份中永久删除，请联系我们。</p></div>
+    <h2>五、第三方</h2>
+    <div class="card"><ul>
+      <li>Google AdMob、Firebase、Google 登录、Apple StoreKit。</li>
+    </ul></div>
+    <h2>六、您的权利</h2>
+    <div class="card"><ul>
+      <li>在 App 中查看/删除数据；可拒绝 ATT；订阅可去广告。</li>
+      <li>可申请删除账户与永久删除云端数据。</li>
+    </ul></div>
+    <h2>七、儿童</h2><div class="card"><p>不面向 13 岁以下儿童。</p></div>
+    <h2>八、更新</h2><div class="card"><p>政策更新时会在 App 内提示并更新日期。</p></div>
+    <h2>九、联系我们</h2><div class="card"><p>邮箱：<a href="mailto:[your-support-email]">[your-support-email]</a></p></div>
+    <footer>版权所有 © 2025 Moneymo</footer>
+  </section>
+
+  <!-- JAPANESE -->
+  <section class="section" id="sec-ja" lang="ja">
+    <div class="card"><p>本プライバシーポリシーは、<strong>Moneymo</strong>（以下「当アプリ」）が情報を収集・利用・保護する方法を説明します。App Store の要件に準拠し、iOS 15.6 以降に適用されます。</p></div>
+    <h2>1. 収集する情報</h2>
+    <div class="card">
+      <h3>アカウント/認証</h3><ul><li><strong>Google サインイン</strong>時のメールアドレスとユーザー ID。</li></ul>
+      <h3>ユーザーが作成する家計データ</h3><ul><li>収支・金額・カテゴリ・日付・通貨・メモ。</li><li>任意：カメラ/写真や音声入力から解析されたレシート情報。</li></ul>
+      <h3>デバイス/診断</h3><ul><li>安定性向上のためのイベント（<strong>Firebase</strong>）。</li></ul>
+      <h3>広告</h3><ul><li><strong>Google AdMob</strong> による広告計測（ATT 許諾時）。</li></ul>
+    </div>
+    <h2>2. 利用目的</h2>
+    <div class="card"><ul>
+      <li>AI 家計簿、検索、分析、多通貨機能の提供。</li>
+      <li>希望時は <strong>Firebase Firestore</strong> によるクラウド同期。</li>
+      <li><strong>StoreKit</strong> による購入/サブスクリプション管理。</li>
+      <li>未購読時は AdMob の報酬広告でクレジット付与。</li>
+      <li>セキュリティおよび法令順守。</li>
+    </ul></div>
+    <h2>3. 端末内処理と権限</h2>
+    <div class="card"><ul>
+      <li><strong>カメラ/写真</strong>：レシート撮影・画像の読み込み。</li>
+      <li><strong>マイク/音声認識</strong>：音声による入力。</li>
+      <li><strong>トラッキング（ATT）</strong>：許諾した場合のみ個別最適化広告/計測。</li>
+    </ul></div>
+    <h2>4. 同期と保存</h2>
+    <div class="card"><p>同期を有効にすると、データはアカウントに紐づく Firestore に保存されます。アプリ内でローカル削除可能。クラウドは <span class="mono">deletedAt</span> による「ソフト削除」。バックアップからの完全削除はご連絡ください。</p></div>
+    <h2>5. 第三者</h2>
+    <div class="card"><ul>
+      <li>Google AdMob / Firebase / Google サインイン / Apple StoreKit</li>
+    </ul></div>
+    <h2>6. 権利</h2>
+    <div class="card"><ul>
+      <li>アプリでデータ閲覧/削除、ATT 拒否、購読で広告非表示。</li>
+      <li>アカウント削除と完全削除の依頼が可能。</li>
+    </ul></div>
+    <h2>7. 児童</h2><div class="card"><p>13 歳未満を対象としていません。</p></div>
+    <h2>8. 変更</h2><div class="card"><p>内容を更新する場合があります。重大な変更はアプリ内で通知します。</p></div>
+    <h2>9. お問い合わせ</h2><div class="card"><p>メール：<a href="mailto:[your-support-email]">[your-support-email]</a></p></div>
+    <footer>© 2025 Moneymo</footer>
+  </section>
+
+  <!-- KOREAN -->
+  <section class="section" id="sec-ko" lang="ko">
+    <div class="card"><p>이 개인정보 처리방침은 <strong>Moneymo</strong>(“앱”)이 정보를 수집·이용·보호하는 방법을 설명합니다. App Store 요구사항을 준수하며 iOS 15.6 이상에 적용됩니다.</p></div>
+    <h2>1. 수집 항목</h2>
+    <div class="card">
+      <h3>계정/인증</h3><ul><li><strong>Google 로그인</strong> 시 이메일 및 사용자 ID.</li></ul>
+      <h3>사용자가 생성한 가계부 데이터</h3><ul><li>수입/지출, 금액, 분류, 날짜, 통화, 메모.</li><li>선택 사항: 카메라/사진 또는 음성 입력에서 추출된 영수증 정보.</li></ul>
+      <h3>장치/진단</h3><ul><li>안정성 개선을 위한 이벤트(<strong>Firebase</strong>).</li></ul>
+      <h3>광고</h3><ul><li><strong>Google AdMob</strong>의 광고 성과·식별자(ATT 동의 시).</li></ul>
+    </div>
+    <h2>2. 이용 목적</h2>
+    <div class="card"><ul>
+      <li>AI 가계부, 검색, 분석, 다중 통화 기능 제공.</li>
+      <li>원할 경우 <strong>Firebase Firestore</strong>로 기기간 동기화.</li>
+      <li><strong>StoreKit</strong>을 통한 구매 및 구독 처리.</li>
+      <li>비구독자는 보상형 광고 시 크레딧 제공.</li>
+      <li>보안 유지 및 법규 준수.</li>
+    </ul></div>
+    <h2>3. 기기 권한</h2>
+    <div class="card"><ul>
+      <li><strong>카메라/사진</strong>: 영수증 촬영 또는 스크린샷 가져오기.</li>
+      <li><strong>마이크/음성 인식</strong>: 음성으로 입력.</li>
+      <li><strong>추적(ATT)</strong>: 허용 시 개인화 광고/측정.</li>
+    </ul></div>
+    <h2>4. 동기화 및 보존</h2>
+    <div class="card"><p>동기화를 켜면 데이터는 계정에 연결된 Firestore에 저장됩니다. 앱에서 로컬 데이터를 삭제할 수 있으며, 클라우드 항목은 <span class="mono">deletedAt</span> 표시로 ‘소프트 삭제’됩니다. 백업에서의 완전 삭제는 문의해 주세요.</p></div>
+    <h2>5. 제3자</h2>
+    <div class="card"><ul>
+      <li>Google AdMob / Firebase / Google 로그인 / Apple StoreKit</li>
+    </ul></div>
+    <h2>6. 이용자 권리</h2>
+    <div class="card"><ul>
+      <li>앱에서 데이터 열람·삭제, ATT 거부, 구독 시 광고 제거.</li>
+      <li>계정 삭제 및 영구 삭제 요청 가능.</li>
+    </ul></div>
+    <h2>7. 아동</h2><div class="card"><p>만 13세 미만 아동을 대상으로 하지 않습니다.</p></div>
+    <h2>8. 변경</h2><div class="card"><p>정책이 변경될 수 있으며, 중요한 변경은 앱 내에서 알립니다.</p></div>
+    <h2>9. 연락처</h2><div class="card"><p>이메일: <a href="mailto:[your-support-email]">[your-support-email]</a></p></div>
+    <footer>© 2025 Moneymo</footer>
+  </section>
+
+  <script>
+    const buttons=[...document.querySelectorAll('.langbar button')];
+    const sections={
+      'en':document.getElementById('sec-en'),
+      'zh-Hant':document.getElementById('sec-zh-Hant'),
+      'zh-Hans':document.getElementById('sec-zh-Hans'),
+      'ja':document.getElementById('sec-ja'),
+      'ko':document.getElementById('sec-ko')
+    };
+    function show(lang){
+      Object.values(sections).forEach(s=>s.classList.remove('active'));
+      (sections[lang]||sections['en']).classList.add('active');
+      buttons.forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));
+      localStorage.setItem('pp-lang',lang);
+    }
+    buttons.forEach(b=>b.addEventListener('click',()=>show(b.dataset.lang)));
+    (function init(){
+      const saved=localStorage.getItem('pp-lang');
+      if(saved && sections[saved]){ show(saved); return; }
+      const sys=(navigator.language||'en').toLowerCase();
+      if(sys.startsWith('zh-hant')||sys==='zh-tw'||sys==='zh-hk') show('zh-Hant');
+      else if(sys.startsWith('zh')) show('zh-Hans');
+      else if(sys.startsWith('ja')) show('ja');
+      else if(sys.startsWith('ko')) show('ko');
+      else show('en');
+    })();
+  </script>
+</div>
+</body>
+</html>
+
