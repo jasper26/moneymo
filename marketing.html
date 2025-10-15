@@ -1,0 +1,415 @@
+<!-- =============================
+File: marketing.html
+Project: moneymo — Multilingual landing page
+Languages: English (en), Traditional Chinese (zh-Hant), Simplified Chinese (zh-Hans), Japanese (ja), Korean (ko)
+============================== -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="meta.title">moneymo — Track money with one sentence</title>
+  <meta name="description" data-i18n="meta.desc" content="Turn everyday text into clean finance logs. Fast, private, and multilingual." />
+  <meta property="og:title" content="moneymo" />
+  <meta property="og:description" content="Turn everyday text into clean finance logs. Fast, private, and multilingual." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <style>
+    :root { --bg:#0b1020; --card:#0f172a; --text:#e5e7eb; --muted:#94a3b8; --accent:#38bdf8; --ring:#22d3ee; }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0b1020,#0b1020 40%,#0a0f1f);color:var(--text);font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700}
+    .brand .logo{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--ring));box-shadow:0 0 20px rgba(56,189,248,.35)}
+    .lang{display:flex;gap:8px;align-items:center}
+    .select{appearance:none;background:var(--card);border:1px solid #1f2a44;color:var(--text);padding:8px 12px;border-radius:10px}
+    .hero{padding:72px 0 32px;display:grid;gap:20px}
+    .headline{font-size:42px;line-height:1.1;letter-spacing:-0.02em}
+    .sub{color:var(--muted);font-size:18px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+    .btn{padding:12px 16px;border-radius:14px;border:1px solid #1f2a44;background:#0e172a;color:#e6f6ff}
+    .btn.primary{background:linear-gradient(135deg,var(--accent),var(--ring));color:#04131a;border:none;box-shadow:0 10px 30px rgba(34,211,238,.25)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+    .card{background:rgba(15,23,42,.75);border:1px solid #1f2a44;border-radius:18px;padding:20px;backdrop-filter: blur(6px)}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .footer{margin-top:56px;padding:24px 0;color:var(--muted);border-top:1px solid #1f2a44;font-size:14px}
+    .badge{display:inline-flex;align-items:center;gap:8px;background:#0a1428;border:1px solid #1f2a44;border-radius:999px;padding:8px 12px;color:#bfe9ff}
+    @media (max-width:900px){.grid{grid-template-columns:1fr 1fr}.headline{font-size:34px}}
+    @media (max-width:600px){.grid{grid-template-columns:1fr}.headline{font-size:30px}}
+  </style>
+</head>
+<body>
+  <header class="container nav">
+    <div class="brand"><div class="logo"></div><span>moneymo</span></div>
+    <div class="lang">
+      <label for="lang" class="sr" aria-hidden="true" style="position:absolute;left:-9999px">Language</label>
+      <select id="lang" class="select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="zh-Hant">繁體中文</option>
+        <option value="zh-Hans">简体中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge" data-i18n="hero.badge">Say it. Logged.</span>
+      <h1 class="headline" data-i18n="hero.title">Track money with one sentence.</h1>
+      <p class="sub" data-i18n="hero.desc">Type "晚餐120" or speak naturally—moneymo turns it into clean transactions, in your language.</p>
+      <div class="cta">
+        <a href="#download" class="btn primary" data-i18n="hero.ctaPrimary">Get the app</a>
+        <a href="support.html" class="btn" data-i18n="hero.ctaSecondary">Need help?</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3 data-i18n="feat.1.title">Multilingual by design</h3>
+        <p class="muted" data-i18n="feat.1.desc">Understands English, 中文（繁/简）, 日本語, and 한국어. Auto-detects your device language.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="feat.2.title">Fast and private</h3>
+        <p class="muted" data-i18n="feat.2.desc">Low-latency parsing with careful prompts. Your data stays yours.</p>
+      </article>
+      <article class="card">
+        <h3 data-i18n="feat.3.title">No-fuss categories</h3>
+        <p class="muted" data-i18n="feat.3.desc">Smart defaults mapped to a clean set of categories you can trust.</p>
+      </article>
+    </section>
+
+    <section id="download" class="grid" style="margin-top:20px">
+      <article class="card" style="grid-column:1/-1">
+        <h3 data-i18n="dl.title">Download</h3>
+        <p data-i18n="dl.desc">Available soon on iOS and Android. Join the waitlist to get early access.</p>
+        <div class="cta">
+          <a class="btn primary" href="#" data-i18n="dl.cta">Join waitlist</a>
+          <a class="btn" href="support.html" data-i18n="dl.support">Visit support</a>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <div>© <span id="y"></span> moneymo · <a href="support.html" data-i18n="footer.support">Support</a> · <a href="#" data-i18n="footer.privacy">Privacy</a></div>
+    </footer>
+  </main>
+
+  <script>
+    // Simple i18n map shared across pages
+    const i18n = {
+      en: {
+        'meta.title':'moneymo — Track money with one sentence',
+        'meta.desc':'Turn everyday text into clean finance logs. Fast, private, and multilingual.',
+        'hero.badge':'Say it. Logged.',
+        'hero.title':'Track money with one sentence.',
+        'hero.desc':'Type "晚餐120" or speak naturally—moneymo turns it into clean transactions, in your language.',
+        'hero.ctaPrimary':'Get the app',
+        'hero.ctaSecondary':'Need help?',
+        'feat.1.title':'Multilingual by design',
+        'feat.1.desc':'Understands English, 中文（繁/简）, 日本語, and 한국어. Auto-detects your device language.',
+        'feat.2.title':'Fast and private',
+        'feat.2.desc':'Low-latency parsing with careful prompts. Your data stays yours.',
+        'feat.3.title':'No-fuss categories',
+        'feat.3.desc':'Smart defaults mapped to a clean set of categories you can trust.',
+        'dl.title':'Download',
+        'dl.desc':'Available soon on iOS and Android. Join the waitlist to get early access.',
+        'dl.cta':'Join waitlist',
+        'dl.support':'Visit support',
+        'footer.support':'Support',
+        'footer.privacy':'Privacy'
+      },
+      'zh-Hant': {
+        'meta.title':'moneymo — 一句話記帳',
+        'meta.desc':'把日常文字變成乾淨的收支紀錄。快速、重隱私、支援多語。',
+        'hero.badge':'開口就記上',
+        'hero.title':'一句話，搞定記帳。',
+        'hero.desc':'輸入「晚餐120」或自然口語，moneymo 會自動轉成乾淨的交易紀錄，還用你的語言。',
+        'hero.ctaPrimary':'下載 App',
+        'hero.ctaSecondary':'需要協助？',
+        'feat.1.title':'原生多語支援',
+        'feat.1.desc':'懂 English、中文（繁／簡）、日本語與韓文。自動偵測裝置語言。',
+        'feat.2.title':'快速而且重隱私',
+        'feat.2.desc':'低延遲解析與嚴謹提示詞，你的資料只屬於你。',
+        'feat.3.title':'分類不再麻煩',
+        'feat.3.desc':'精簡且可靠的分類，套用就能用。',
+        'dl.title':'下載',
+        'dl.desc':'即將上架 iOS / Android。加入候補名單搶先體驗。',
+        'dl.cta':'加入候補名單',
+        'dl.support':'前往支援',
+        'footer.support':'支援',
+        'footer.privacy':'隱私權'
+      },
+      'zh-Hans': {
+        'meta.title':'moneymo — 一句话记账',
+        'meta.desc':'把日常文字变成干净的收支记录。快速、重隐私、支持多语。',
+        'hero.badge':'开口就记上',
+        'hero.title':'一句话，搞定记账。',
+        'hero.desc':'输入“晚餐120”或自然口语，moneymo 会自动转成干净的交易记录，并使用你的语言。',
+        'hero.ctaPrimary':'下载 App',
+        'hero.ctaSecondary':'需要帮助？',
+        'feat.1.title':'原生多语支持',
+        'feat.1.desc':'懂 English、中文（繁／简）、日本語与韩文。自动检测设备语言。',
+        'feat.2.title':'快速而且重隐私',
+        'feat.2.desc':'低时延解析与严谨提示词，你的数据只属于你。',
+        'feat.3.title':'分类不再麻烦',
+        'feat.3.desc':'精简且可靠的分类，开箱即用。',
+        'dl.title':'下载',
+        'dl.desc':'即将上线 iOS / Android。加入候补名单抢先体验。',
+        'dl.cta':'加入候补名单',
+        'dl.support':'前往支持',
+        'footer.support':'支持',
+        'footer.privacy':'隐私'
+      },
+      ja: {
+        'meta.title':'moneymo — 一言で家計管理',
+        'meta.desc':'日常の言葉をきれいな収支記録に。高速・プライバシー重視・多言語対応。',
+        'hero.badge':'言えば、記録完了',
+        'hero.title':'ひと言で、家計管理。',
+        'hero.desc':'「夕食120」など自然な言い方で OK。moneymo があなたの言語で取引に変換します。',
+        'hero.ctaPrimary':'アプリを入手',
+        'hero.ctaSecondary':'サポート',
+        'feat.1.title':'最初から多言語',
+        'feat.1.desc':'英語・中国語（繁／簡）・日本語・韓国語に対応。端末の言語を自動検出。',
+        'feat.2.title':'高速かつプライバシー重視',
+        'feat.2.desc':'低レイテンシー解析と丁寧なプロンプト。データはあなたのもの。',
+        'feat.3.title':'迷わないカテゴリ',
+        'feat.3.desc':'信頼できる最小限のカテゴリを用意。',
+        'dl.title':'ダウンロード',
+        'dl.desc':'まもなく iOS / Android で提供。先行アクセスに登録しましょう。',
+        'dl.cta':'ウェイトリストに参加',
+        'dl.support':'サポートへ',
+        'footer.support':'サポート',
+        'footer.privacy':'プライバシー'
+      },
+      ko: {
+        'meta.title':'moneymo — 한 문장으로 가계부',
+        'meta.desc':'일상 문장을 깔끔한 거래 기록으로. 빠르고, 프라이버시 중심, 다국어 지원.',
+        'hero.badge':'말하면 끝',
+        'hero.title':'한 문장으로 기록하세요.',
+        'hero.desc':'"저녁 120"처럼 자연스럽게 말하면 moneymo가 당신의 언어로 거래로 바꿔줍니다.',
+        'hero.ctaPrimary':'앱 받기',
+        'hero.ctaSecondary':'도움이 필요하신가요?',
+        'feat.1.title':'태생부터 다국어',
+        'feat.1.desc':'영어, 중국어(번/간), 일본어, 한국어 지원. 기기 언어 자동 감지.',
+        'feat.2.title':'빠르고 사생활 중심',
+        'feat.2.desc':'낮은 지연의 파싱과 신중한 프롬프트. 데이터는 온전히 당신의 것.',
+        'feat.3.title':'간단한 카테고리',
+        'feat.3.desc':'신뢰할 수 있는 최소한의 카테고리를 제공합니다.',
+        'dl.title':'다운로드',
+        'dl.desc':'곧 iOS / Android에서 제공. 얼리 액세스 대기자 명단에 참여하세요.',
+        'dl.cta':'대기자 명단 참여',
+        'dl.support':'지원 방문',
+        'footer.support':'지원',
+        'footer.privacy':'개인정보'
+      }
+    };
+
+    function applyI18n(lang){
+      const dict = i18n[lang] || i18n['en'];
+      document.documentElement.lang = (lang==='zh-Hant'?'zh-Hant':lang);
+      document.querySelectorAll('[data-i18n]').forEach(el=>{
+        const key = el.getAttribute('data-i18n');
+        const val = dict[key];
+        if(!val) return;
+        if(el.tagName.toLowerCase()==='meta') el.setAttribute('content', val);
+        else el.textContent = val;
+      });
+      document.title = dict['meta.title'] || 'moneymo';
+      // Persist
+      localStorage.setItem('moneymo.lang', lang);
+    }
+
+    const select = document.getElementById('lang');
+    const saved = localStorage.getItem('moneymo.lang');
+    const initial = saved || (navigator.language||'en').toLowerCase().startsWith('zh')
+      ? (['tw','hk','mo'].some(r => (navigator.language||'').toLowerCase().includes(r)) ? 'zh-Hant' : 'zh-Hans')
+      : (['ja','ko'].some(x => (navigator.language||'').toLowerCase().startsWith(x)) ? (navigator.language||'').slice(0,2) : 'en');
+    select.value = saved || initial;
+    applyI18n(select.value);
+    select.addEventListener('change', e=> applyI18n(e.target.value));
+
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
+<!-- =============================
+File: support.html (same i18n map, simpler layout)
+============================== -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="s.title">moneymo — Support</title>
+  <meta name="description" data-i18n="s.desc" content="Get help, FAQs, and contact options for moneymo." />
+  <style>
+    :root { --card:#0f172a; --ink:#e5e7eb; --muted:#94a3b8; --line:#1f2a44; --accent:#38bdf8 }
+    html,body{margin:0;background:#0b1020;color:var(--ink);font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans}
+    .container{max-width:900px;margin:0 auto;padding:24px}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .select{appearance:none;background:#0a1428;border:1px solid var(--line);color:var(--ink);padding:8px 12px;border-radius:10px}
+    .card{background:rgba(15,23,42,.75);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
+    h1{font-size:28px;margin:16px 0}
+    h2{font-size:18px;margin:10px 0}
+    a{color:var(--accent)}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header class="container nav">
+    <a href="marketing.html" aria-label="Home" style="display:flex;align-items:center;gap:10px"><span style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#38bdf8,#22d3ee);display:inline-block"></span> moneymo</a>
+    <select id="lang2" class="select" aria-label="Language">
+      <option value="en">English</option>
+      <option value="zh-Hant">繁體中文</option>
+      <option value="zh-Hans">简体中文</option>
+      <option value="ja">日本語</option>
+      <option value="ko">한국어</option>
+    </select>
+  </header>
+
+  <main class="container">
+    <h1 data-i18n="s.h1">Support</h1>
+
+    <section class="card">
+      <h2 data-i18n="s.quick.title">Quick help</h2>
+      <ul>
+        <li data-i18n="s.quick.1">Why are my titles still in English?</li>
+        <li data-i18n="s.quick.2">How to change my default currency?</li>
+        <li data-i18n="s.quick.3">How to report a parsing mistake?</li>
+      </ul>
+      <p class="muted" data-i18n="s.quick.note">Tip: set language to “Follow App Language (auto)” to match your device.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="s.contact.title">Contact us</h2>
+      <p data-i18n="s.contact.desc">Email <a href="mailto:support@moneymo.app">support@moneymo.app</a> or open an issue on GitHub.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="s.faq.title">FAQs</h2>
+      <details>
+        <summary data-i18n="s.faq.a.q">Does moneymo work offline?</summary>
+        <p class="muted" data-i18n="s.faq.a.a">Not yet. We use a low-latency API for accurate parsing.</p>
+      </details>
+      <details>
+        <summary data-i18n="s.faq.b.q">Can I export my data?</summary>
+        <p class="muted" data-i18n="s.faq.b.a">Yes, CSV export is planned. You always own your data.</p>
+      </details>
+      <details>
+        <summary data-i18n="s.faq.c.q">Which languages are supported?</summary>
+        <p class="muted" data-i18n="s.faq.c.a">English, Traditional Chinese, Simplified Chinese, Japanese, and Korean.</p>
+      </details>
+    </section>
+
+    <p class="muted">© <span id="y2"></span> moneymo</p>
+  </main>
+
+  <script>
+    // Reuse same i18n keys from marketing + support keys below
+    const i18n = (window.i18n)||{
+      en:{
+        's.title':'moneymo — Support', 's.desc':'Get help, FAQs, and contact options for moneymo.',
+        's.h1':'Support',
+        's.quick.title':'Quick help',
+        's.quick.1':'Why are my titles still in English?',
+        's.quick.2':'How to change my default currency?',
+        's.quick.3':'How to report a parsing mistake?',
+        's.quick.note':'Tip: set language to “Follow App Language (auto)” to match your device.',
+        's.contact.title':'Contact us',
+        's.contact.desc':'Email support@moneymo.app or open an issue on GitHub.',
+        's.faq.title':'FAQs',
+        's.faq.a.q':'Does moneymo work offline?','s.faq.a.a':'Not yet. We use a low-latency API for accurate parsing.',
+        's.faq.b.q':'Can I export my data?','s.faq.b.a':'Yes, CSV export is planned. You always own your data.',
+        's.faq.c.q':'Which languages are supported?','s.faq.c.a':'English, Traditional Chinese, Simplified Chinese, Japanese, and Korean.'
+      },
+      'zh-Hant':{
+        's.title':'moneymo — 支援', 's.desc':'取得協助、常見問題與聯絡方式。',
+        's.h1':'支援',
+        's.quick.title':'快速協助',
+        's.quick.1':'為何卡片標題還是英文？',
+        's.quick.2':'如何更改預設幣別？',
+        's.quick.3':'如何回報解析錯誤？',
+        's.quick.note':'小撇步：語言選「跟隨 App（auto）」即可自動使用裝置語言。',
+        's.contact.title':'聯絡我們',
+        's.contact.desc':'來信 support@moneymo.app 或到 GitHub 建立 issue。',
+        's.faq.title':'常見問題',
+        's.faq.a.q':'可以離線使用嗎？','s.faq.a.a':'目前尚未支援。為確保準確度，需連線低延遲 API。',
+        's.faq.b.q':'可以匯出資料嗎？','s.faq.b.a':'可以，將提供 CSV 匯出。你的資料永遠屬於你。',
+        's.faq.c.q':'支援哪些語言？','s.faq.c.a':'英語、繁體中文、簡體中文、日語與韓語。'
+      },
+      'zh-Hans':{
+        's.title':'moneymo — 支持', 's.desc':'获取帮助、常见问题与联系方式。',
+        's.h1':'支持',
+        's.quick.title':'快速帮助',
+        's.quick.1':'为什么卡片标题还是英文？',
+        's.quick.2':'如何更改默认币种？',
+        's.quick.3':'如何反馈解析错误？',
+        's.quick.note':'小技巧：语言选择“跟随 App（auto）”即可自动使用设备语言。',
+        's.contact.title':'联系我们',
+        's.contact.desc':'发送邮件至 support@moneymo.app 或到 GitHub 提交 issue。',
+        's.faq.title':'常见问题',
+        's.faq.a.q':'可以离线使用吗？','s.faq.a.a':'暂不支持。为保证准确度，需要连接低时延 API。',
+        's.faq.b.q':'可以导出数据吗？','s.faq.b.a':'可以，计划提供 CSV 导出。你的数据始终属于你。',
+        's.faq.c.q':'支持哪些语言？','s.faq.c.a':'英语、繁体中文、简体中文、日语与韩语。'
+      },
+      ja:{
+        's.title':'moneymo — サポート', 's.desc':'ヘルプ、FAQ、連絡方法はこちら。',
+        's.h1':'サポート',
+        's.quick.title':'クイックヘルプ',
+        's.quick.1':'なぜカードのタイトルが英語のまま？',
+        's.quick.2':'デフォルト通貨の変更方法は？',
+        's.quick.3':'解析ミスの報告方法は？',
+        's.quick.note':'ヒント：言語を「アプリに合わせる（auto）」にすると端末言語になります。',
+        's.contact.title':'お問い合わせ',
+        's.contact.desc':'support@moneymo.app までメール、または GitHub で issue を作成してください。',
+        's.faq.title':'よくある質問',
+        's.faq.a.q':'オフラインで使えますか？','s.faq.a.a':'まだです。正確な解析のため低レイテンシー API を利用しています。',
+        's.faq.b.q':'データをエクスポートできますか？','s.faq.b.a':'はい。CSV のエクスポートを予定しています。データの所有権は常にあなたにあります。',
+        's.faq.c.q':'対応言語は？','s.faq.c.a':'英語・繁体字中国語・簡体字中国語・日本語・韓国語に対応しています。'
+      },
+      ko:{
+        's.title':'moneymo — 지원', 's.desc':'도움말, FAQ, 연락처 정보를 확인하세요.',
+        's.h1':'지원',
+        's.quick.title':'빠른 도움',
+        's.quick.1':'왜 카드 제목이 아직 영어인가요?',
+        's.quick.2':'기본 통화를 변경하는 방법은?',
+        's.quick.3':'파싱 오류를 신고하려면?',
+        's.quick.note':'팁: 언어를 “앱과 동일(auto)”로 설정하면 기기 언어를 사용합니다.',
+        's.contact.title':'문의하기',
+        's.contact.desc':'support@moneymo.app 으로 이메일을 보내거나 GitHub에 이슈를 등록하세요.',
+        's.faq.title':'자주 묻는 질문',
+        's.faq.a.q':'오프라인으로 사용할 수 있나요?','s.faq.a.a':'아직은 불가합니다. 정확도를 위해 저지연 API를 사용합니다.',
+        's.faq.b.q':'데이터를 내보낼 수 있나요?','s.faq.b.a':'예, CSV 내보내기를 제공할 예정입니다. 데이터의 소유권은 항상 사용자에게 있습니다.',
+        's.faq.c.q':'지원 언어는 무엇인가요?','s.faq.c.a':'영어, 번체/간체 중국어, 일본어, 한국어를 지원합니다.'
+      }
+    };
+
+    function apply(lang){
+      const dict = i18n[lang] || i18n.en;
+      document.documentElement.lang = (lang==='zh-Hant'?'zh-Hant':lang);
+      document.querySelectorAll('[data-i18n]').forEach(el=>{
+        const k = el.getAttribute('data-i18n');
+        const v = dict[k];
+        if(!v) return;
+        if(el.tagName.toLowerCase()==='meta') el.setAttribute('content', v); else el.textContent = v;
+      });
+      document.title = dict['s.title'] || 'Support — moneymo';
+      localStorage.setItem('moneymo.lang', lang);
+    }
+
+    const sel = document.getElementById('lang2');
+    const saved = localStorage.getItem('moneymo.lang') || 'en';
+    sel.value = saved;
+    apply(saved);
+    sel.addEventListener('change', e=> apply(e.target.value));
+
+    document.getElementById('y2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
